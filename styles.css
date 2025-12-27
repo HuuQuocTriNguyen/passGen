@@ -1,0 +1,155 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+body {
+    background-color: #202835;
+    color: #FBFDFF;
+    font-family: "Montserrat", sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+p {
+    color: #B6BBC3;
+    margin-bottom: 50px;
+}
+
+button {
+    background-color: #55B685;
+    border: none;
+    width: 200px;
+    height: 40px;
+    border-radius: 5px;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    transition: 0.3s;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+
+button:hover {
+    font-weight: bold;
+    box-shadow: 0 0 10px #55B685;
+}
+
+button:active {
+    background-color: transparent;
+    border: 1px solid #55B685;
+}
+
+hr {
+    border: 1px solid white;
+    margin-bottom: 20px;
+}
+
+.password-box, .password-box-two {
+    background-color: #2A3548;
+    width: 100%;
+    padding: 16px 18px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.06);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+    color: #8ddaa0;                     
+    font-size: 18px;
+    letter-spacing: 0.2px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform .12s ease, background .12s ease, border-color .12s ease;
+}
+
+.password-box:hover, .password-box-two:hover {
+    transform: translateY(-1px);
+    background: rgba(255,255,255,0.06);
+    border-color: rgba(255,255,255,0.10);
+}
+  
+.password-box:active, .password-box-two:active {
+    transform: translateY(0px);
+}
+
+.answer-box {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 14px;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 14px;
+    padding: 16px 20px;
+    margin: 32px 0;
+  }
+  
+.length-control {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: #d1d5db;
+    font-size: 14px;
+}
+
+.length-control input {
+    width: 100px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #1f2937;
+    color: #9AE6B4;
+    font-size: 16px;
+}
+
+.toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #e5e7eb;
+    font-size: 15px;
+}
+
+.toggle input {
+    appearance: none;
+    width: 38px;
+    height: 20px;
+    background: #374151;
+    border-radius: 999px;
+    position: relative;
+    cursor: pointer;
+    transition: background .2s;
+}
+
+.toggle input::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 16px;
+    height: 16px;
+    background: white;
+    border-radius: 50%;
+    transition: transform .2s;
+}
+
+.toggle input:checked {
+    background: #6EE7B7;
+}
+
+.toggle input:checked::before {
+    transform: translateX(18px);
+}
